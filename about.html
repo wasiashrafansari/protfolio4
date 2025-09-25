@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>About</title>
+  <style>
+    body {
+      background-image: url("gamma background.png");
+      font-family: Arial, Helvetica, sans-serif;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start; /* top se start */
+      min-height: 100vh;
+      text-align: center;
+    }
+
+    .box {
+      background: #ffffff;
+      padding: 10px;
+      margin-top: 80px;   /* yahan se top ka gap mil jayega */
+      border-radius: 10px;
+      width: 250px;
+    }
+
+    .outer-box {
+      background: #ffffff;
+      padding: 20px;
+      margin-top: 30px;   /* heading aur box ke darmiyan gap */
+      border-radius: 12px;
+      width: 400px;
+    }
+
+    .box-container {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      margin-top: 20px;
+    }
+
+    .box1, .box2, .box3 {
+      background: #e7e5e5;
+      width: 100px;
+      height: 100px;
+      border-radius: 8px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h2>My Skills</h2>
+  </div>
+
+  <div class="outer-box">
+    <div class="box-container">
+      <div class="box1"><p>C++</p></div>
+      <div class="box2"><p>HTML</p></div>
+      <div class="box3"><p>CSS</p></div>
+    </div>
+  </div>
+</body>
+</html>
